@@ -1,0 +1,16 @@
+{
+  "depth": "standard",
+  "language_style": "口语化且接地气",
+  "sentence_length": "短句为主（简洁直接，节奏快）",
+  "paragraph_structure": "长段落，一气呵成的叙事方式",
+  "opening_type": "观察现象引入",
+  "ending_type": "总结式结尾",
+  "narrative_perspective": "第二人称（直接对话式）",
+  "tense": "过去和现在混合",
+  "rhetoric": ["对比", "举例", "设问/反问"],
+  "emotional_tone": "冷静观察，略带讽刺",
+  "argumentation": ["对比论证", "举例论证"],
+  "reader_interaction": "引导式思考",
+  "vocabulary_patterns": ["发现", "就会", "其实", "因为", "所以", "但是", "比如", "就像"],
+  "style_notes": "直接、不矫情、用简单语言讲复杂问题、贴近生活"
+}
